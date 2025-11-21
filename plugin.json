@@ -1,0 +1,19 @@
+{
+  "$schema": "https://acode.app/schema/plugin/v0.1.0.json",
+  "id": "gdscript.support",
+  "name": "GDScript Support", 
+  "main": "main.js",
+  "version": "1.0.0",
+  "description": "Complete GDScript syntax support for Godot",
+  "repository": "https://github.com/OasisDevRu/GDScriptPlugin_for_Acode",
+  "icon": "icon.png",
+  "minVersionCode": 290,
+  "license": "MIT",
+  "keywords": ["gdscript", "godot", "syntax"],
+  "price": 0,
+  "author": {
+    "name": "OasisDevRu",
+    "email": "OasisDevRu@mail.ru",
+    "github": "https://github.com/OasisDevRu"
+  }
+}

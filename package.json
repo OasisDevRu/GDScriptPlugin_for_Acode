@@ -1,0 +1,21 @@
+{
+  "name": "gdscript-support",
+  "version": "1.0.0",
+  "description": "GDScript syntax highlighting for Acode editor",
+  "main": "src/main.js",
+  "repository": "https://github.com/OasisDevRu/GDScriptPlugin_for_Acode",
+  "author": "OasisDevRu",
+  "license": "MIT",
+  "dependencies": {
+    "@types/ace": "^0.0.52",
+    "html-tag-js": "^2.4.15"
+  },
+  "devDependencies": {
+    "jszip": "^3.10.1"
+  },
+  "scripts": {
+    "dev": "node esbuild.config.mjs --serve",
+    "build": "node esbuild.config.mjs"
+  },
+  "browserslist": "cover 100%,not android < 5"
+}
